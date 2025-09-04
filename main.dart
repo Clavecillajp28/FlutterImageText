@@ -64,7 +64,7 @@ class MyHomePage extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center ,
           children: [
-            Image.network('https://image.tmdb.org/t/p/original/wMUNrwZmGKgFrclABHrRZD1jF49.jpg',
+            Image.network('Peaky.webp',
               width : 500,
             height: 500,),
 
